@@ -1,0 +1,22 @@
+import random
+
+# Generate a list of random numbers
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in descending order
+random_numbers.sort(reverse=True)
+
+# Print the sorted list
+print(random_numbers)
+
+# Calculate the sum of the list
+sum_numbers = sum(random_numbers)
+
+# Print the sum
+print("Sum of the numbers:", sum_numbers)
+
+# Check if the sum is even or odd
+if sum_numbers % 2 == 0:
+    print("The sum is even")
+else:
+    print("The sum is odd")
